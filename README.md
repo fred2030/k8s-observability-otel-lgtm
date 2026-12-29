@@ -1,6 +1,6 @@
 # Lumen: SLO-driven observability with OpenTelemetry and the LGTM stack
 
-[![ci](https://github.com/FRED2030/k8s-observability-otel-lgtm/actions/workflows/ci.yml/badge.svg)](https://github.com/FRED2030/k8s-observability-otel-lgtm/actions/workflows/ci.yml)
+[![ci](https://github.com/fred2030/k8s-observability-otel-lgtm/actions/workflows/ci.yml/badge.svg)](https://github.com/fred2030/k8s-observability-otel-lgtm/actions/workflows/ci.yml)
 
 Two microservices are instrumented once with **OpenTelemetry**. The **OTel Collector** sends every signal to the right backend: **Prometheus** for metrics, **Tempo** for traces and **Loki** for logs. **Grafana** links them together, so you can go from a latency spike to the exact trace and its log lines in two clicks. Alerting is built on **SLOs and error budgets** with multi-window burn-rate alerts. Every alert has a runbook, and the alerts are unit-tested in CI.
 

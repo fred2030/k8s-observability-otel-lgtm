@@ -51,7 +51,7 @@ tests:
               slo: availability
             exp_annotations:
               summary: "orders is burning its availability error budget at over 14x the safe rate"
-              runbook_url: https://github.com/FRED2030/k8s-observability-otel-lgtm/blob/main/docs/runbooks/availability-burn.md
+              runbook_url: https://github.com/fred2030/k8s-observability-otel-lgtm/blob/main/docs/runbooks/availability-burn.md
       - eval_time: 70m
         alertname: LumenAvailabilityBudgetBurnSlow
         exp_alerts:
@@ -61,7 +61,7 @@ tests:
               slo: availability
             exp_annotations:
               summary: "orders is steadily burning its availability error budget at over 6x the safe rate"
-              runbook_url: https://github.com/FRED2030/k8s-observability-otel-lgtm/blob/main/docs/runbooks/availability-burn.md
+              runbook_url: https://github.com/fred2030/k8s-observability-otel-lgtm/blob/main/docs/runbooks/availability-burn.md
       # Healthy signals must stay quiet.
       - eval_time: 70m
         alertname: LumenLatencyBudgetBurnFast
@@ -88,4 +88,4 @@ tests:
               slo: none
             exp_annotations:
               summary: "The OpenTelemetry Collector is not being scraped, so SLO data is missing"
-              runbook_url: https://github.com/FRED2030/k8s-observability-otel-lgtm/blob/main/docs/runbooks/telemetry-pipeline-down.md
+              runbook_url: https://github.com/fred2030/k8s-observability-otel-lgtm/blob/main/docs/runbooks/telemetry-pipeline-down.md
